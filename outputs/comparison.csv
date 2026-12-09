@@ -1,0 +1,11 @@
+video,jenis,manual,baseline,finetune,error_baseline_%,error_finetune_%
+siang,motor,35,28,28,20.0,20.0
+siang,mobil,19,16,17,15.8,10.5
+siang,bus,0,0,0,n/a,n/a
+siang,truk,0,0,1,n/a,n/a
+siang,total,54,44,46,18.5,14.8
+malam,motor,40,10,31,75.0,22.5
+malam,mobil,4,7,4,75.0,0.0
+malam,bus,0,0,1,n/a,n/a
+malam,truk,0,2,1,n/a,n/a
+malam,total,44,19,37,56.8,15.9

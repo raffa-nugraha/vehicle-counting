@@ -1,0 +1,12 @@
+# Data dan video mentah (jangan di-commit)
+data/
+videos/
+
+# Hasil video besar dan bobot model
+outputs/*.mp4
+*.pt
+*.zip
+
+# Cache Python dan Jupyter
+.ipynb_checkpoints/
+__pycache__/
