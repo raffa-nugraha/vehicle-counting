@@ -1,6 +1,6 @@
 # Penghitung Kendaraan pada Video CCTV dengan YOLOv8 dan Tracking
 
-[ISI: GIF demo 10 sampai 15 detik dari `finetune_m960_siang_60s.mp4`]
+![Demo deteksi dan penghitungan kendaraan](outputs/demo_siang.gif)
 
 ## Ringkasan
 
