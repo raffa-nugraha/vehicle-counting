@@ -177,20 +177,22 @@ Tidak ditemukan kasus hitung ganda pada catatan manual. Ini tidak berarti tidak 
 
 Semua langkah dijalankan dalam satu notebook: `notebooks/01_baseline.ipynb`. Notebook ini dibuat untuk Google Colab dengan GPU T4.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/raffa-nugraha/vehicle-counting/blob/main/notebooks/01_baseline.ipynb)
+
 1. Siapkan dua hal di Google Drive:
    - `MyDrive/vehicle-counting/data/vehicle-cctv-v1.zip` (dataset dari Roboflow, tidak ada di repositori)
    - `MyDrive/vehicle-counting/videos/` berisi dua video 60 detik (tidak ada di repositori)
-2. Buka `notebooks/01_baseline.ipynb` di Google Colab, lalu pilih **Runtime > Change runtime type > T4 GPU**.
-3. Jalankan sel dari atas ke bawah. Notebook ini mencakup:
+2. Buka notebook di Google Colab, lalu pilih **Runtime > Change runtime type > T4 GPU**.
+3. Jalankan sel per bagian, bukan **Run all**, karena training memakan waktu berjam-jam. Notebook ini mencakup:
    - baseline YOLOv8 pretrained pada dua video
    - training model A (imgsz 640) dan B (imgsz 960) pada dataset CCTV
    - evaluasi pada folder test
    - hitungan kendaraan dengan model B dan perbandingan dengan hitungan manual
    - pengambilan frame contoh untuk analisis error
 
-Hitungan manual tersimpan di `ground_truth.csv` dan tidak dihasilkan oleh notebook. Training bisa memakan waktu beberapa puluh menit per eksperimen.
+Hitungan manual tersimpan di `ground_truth.csv` dan tidak dihasilkan oleh notebook.
 
-[ISI: tombol Open in Colab untuk `01_baseline.ipynb`]
+Bobot model (`best.pt`) tidak diunggah ke repositori. Notebook melatih ulang model dari bobot pretrained YOLOv8m, dan hasil training disimpan di Google Drive.
 
 ## Pengembangan Lanjutan
 
